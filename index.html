@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Page</title>
+    <style>
+        :root { --accent: #2563eb; --bg: #f8fafc; --text: #0f172a; }
+        body { margin:0; font-family:Segoe UI, Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); }
+        header { background:linear-gradient(90deg,#0ea5e9, #7c3aed); color:#fff; padding:2rem 1rem; text-align:center; }
+        .container { max-width:900px; margin:1.25rem auto; padding:0 1rem; }
+        .card { background:#fff; border-radius:8px; padding:1rem; box-shadow:0 6px 18px rgba(15,23,42,0.06); }
+        nav { display:flex; gap:1rem; justify-content:center; margin-top:0.5rem; }
+        a.button { background:var(--accent); color:#fff; padding:.5rem .75rem; border-radius:6px; text-decoration:none; }
+        footer { text-align:center; color:#6b7280; padding:1.25rem 0; margin-top:1.25rem; }
+        @media(min-width:700px){ nav { justify-content:flex-end; } header { text-align:left; padding:3rem 1rem; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Welcome to Your Simple Page</h1>
+            <p style="opacity:.9; margin-top:.25rem;">A minimal, responsive HTML template you can build from.</p>
+            <nav>
+                <a href="#about" style="color:rgba(255,255,255,.95); text-decoration:none;">About</a>
+                <a href="#features" style="color:rgba(255,255,255,.95); text-decoration:none;">Features</a>
+                <a class="button" href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top:1rem;">
+        <section id="about" class="card" style="margin-bottom:1rem;">
+            <h2>About</h2>
+            <p>This page is intentionally simple: readable HTML, inline CSS for quick edits, and accessible structure.</p>
+        </section>
+
+        <section id="features" class="card" style="margin-bottom:1rem;">
+            <h2>Features</h2>
+            <ul>
+                <li>Responsive layout using a fluid container and media query</li>
+                <li>Clean, readable markup with semantic sections</li>
+                <li>Small, copyable template to get started fast</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="card">
+            <h2>Contact</h2>
+            <p>Try the simple form below — it doesn't submit anywhere; it's a UI placeholder.</p>
+            <form onsubmit="event.preventDefault(); alert('Form submitted (demo)');" style="display:grid; gap:.5rem; max-width:480px;">
+                <input type="text" name="name" placeholder="Your name" style="padding:.5rem; border:1px solid #e6e6e6; border-radius:6px;">
+                <input type="email" name="email" placeholder="you@example.com" style="padding:.5rem; border:1px solid #e6e6e6; border-radius:6px;">
+                <textarea name="message" rows="4" placeholder="Message" style="padding:.5rem; border:1px solid #e6e6e6; border-radius:6px;"></textarea>
+                <button type="submit" class="button" style="width:fit-content;">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <small>Made with ♥ — copy and modify as you like.</small>
+        </div>
+    </footer>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple HTML Page</title>
+    <style>
+        :root{--bg:#f7f7f7;--card:#fff;--accent:#0366d6;--text:#222}
+        body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial;color:var(--text);background:var(--bg)}
+        header{background:var(--accent);color:#fff;padding:1rem}
+        .container{max-width:900px;margin:1.25rem auto;padding:0 1rem}
+        nav a{color:#fff;margin-right:1rem;text-decoration:none}
+        .card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+        footer{text-align:center;color:#666;padding:1rem;font-size:.9rem}
+        .btn{background:var(--accent);color:#fff;border:none;padding:.5rem 1rem;border-radius:6px;cursor:pointer}
+        /* dark theme (toggled) */
+        body.dark{--bg:#0e1113;--card:#111214;--accent:#0b66a6;--text:#dde6ee}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Simple HTML Starter</h1>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Welcome</h2>
+            <p>This is a minimal starter page. Open <strong>index.html</strong> and edit to get started.</p>
+            <button id="themeToggle" class="btn">Toggle Theme</button>
+        </section>
+    </main>
+
+    <footer>
+        &copy; <span id="year"></span> Simple Site
+    </footer>
+
+    <script>
+        // set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+        // theme toggle
+        document.getElementById('themeToggle').addEventListener('click', () => {
+            document.body.classList.toggle('dark');
+        });
+    </script>
+</body>
+</html>
